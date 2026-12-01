@@ -1,0 +1,446 @@
+/* =====================================================
+   ARENA PRO SPORTS
+   Estilização externa do catálogo de produtos
+   Identidade visual: Natureza e Confiança
+===================================================== */
+
+
+/* CORES E CONFIGURAÇÕES GERAIS */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #F1F6F8;
+    color: #172B3A;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+/* CABEÇALHO */
+
+#cabecalho-principal {
+    background-color: #102A43;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 45px 20px;
+    border-bottom: 5px solid #38A3A5;
+}
+
+#cabecalho-principal h1 {
+    margin: 0;
+    font-size: 36px;
+    letter-spacing: 1px;
+}
+
+#cabecalho-principal p {
+    margin: 8px 0;
+    color: #DCEEF2;
+}
+
+#cabecalho-principal p:first-of-type {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+/* CONTEÚDO PRINCIPAL */
+
+#conteudo-principal {
+    width: 90%;
+    max-width: 1200px;
+    margin: 35px auto;
+}
+
+
+/* SEÇÕES */
+
+.secao {
+    background-color: #FFFFFF;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    border: 1px solid #D7E2E8;
+    box-shadow: 0 3px 10px rgba(16, 42, 67, 0.06);
+}
+
+.secao h2 {
+    color: #102A43;
+    font-size: 25px;
+    border-bottom: 3px solid #38A3A5;
+    padding-bottom: 12px;
+    margin-top: 0;
+}
+
+.secao h3 {
+    color: #256D85;
+    margin-top: 28px;
+}
+
+.secao p {
+    color: #425466;
+}
+
+
+/* LISTAS */
+
+.lista-categorias,
+.lista-ranking {
+    padding-left: 28px;
+}
+
+.lista-categorias li,
+.lista-ranking li {
+    margin-bottom: 10px;
+}
+
+.lista-categorias > li {
+    color: #102A43;
+}
+
+.sublista-categorias {
+    margin-top: 8px;
+    color: #425466;
+}
+
+.lista-ranking li::marker {
+    color: #256D85;
+    font-weight: bold;
+}
+
+
+/* GLOSSÁRIO */
+
+.glossario-tecnico {
+    background-color: #F1F7F8;
+    padding: 20px 25px;
+    border-left: 4px solid #38A3A5;
+    border-radius: 5px;
+}
+
+.glossario-tecnico dt {
+    color: #102A43;
+    margin-top: 15px;
+}
+
+.glossario-tecnico dd {
+    color: #425466;
+    margin: 5px 0 15px 20px;
+}
+
+
+/* TABELAS */
+
+.tabela-responsiva {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: #FFFFFF;
+}
+
+caption {
+    padding: 15px;
+    color: #102A43;
+    font-weight: bold;
+    text-align: left;
+}
+
+th {
+    background-color: #174A63;
+    color: #FFFFFF;
+    padding: 14px 10px;
+    text-align: left;
+}
+
+td {
+    padding: 12px 10px;
+    border: 1px solid #D7E2E8;
+    color: #263B4A;
+    vertical-align: middle;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #F1F6F8;
+}
+
+tbody tr:hover {
+    background-color: #E3F1F2;
+}
+
+tfoot td {
+    background-color: #E7F0F3;
+    color: #425466;
+    text-align: center;
+    font-size: 13px;
+}
+
+
+/* CATEGORIAS E DISPONIBILIDADE */
+
+.celula-categoria {
+    background-color: #DCECEF;
+    color: #102A43;
+    text-align: center;
+    font-weight: bold;
+}
+
+.preco {
+    color: #176B55;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.disponivel {
+    background-color: #E1F3E8;
+    color: #176B45;
+    text-align: center;
+    font-weight: bold;
+}
+
+.alerta {
+    background-color: #FFF4D6;
+    color: #805B13;
+    text-align: center;
+    font-weight: bold;
+}
+
+.esgotado {
+    background-color: #FCE8E8;
+    color: #963B3B;
+    text-align: center;
+    font-weight: bold;
+}
+
+
+/* TABELA DE FORNECEDORES */
+
+.tabela-suprimentos-pai {
+    border: 1px solid #A9BBC6;
+}
+
+.tabela-suprimentos-pai > thead th {
+    background-color: #102A43;
+}
+
+.tabela-fornecedores-filha {
+    width: 100%;
+    margin: 5px 0;
+    font-size: 13px;
+    border: 1px solid #C7D7DF;
+}
+
+.tabela-fornecedores-filha th {
+    background-color: #39758A;
+    font-size: 13px;
+    padding: 10px 6px;
+}
+
+.tabela-fornecedores-filha td {
+    padding: 9px 6px;
+}
+
+
+/* FORMULÁRIO */
+
+.formulario-cadastro {
+    margin-top: 25px;
+}
+
+.grupo-campos {
+    border: 1px solid #C7D7DF;
+    border-radius: 8px;
+    padding: 22px;
+    margin-bottom: 25px;
+    background-color: #F8FBFC;
+}
+
+.grupo-campos legend {
+    color: #174A63;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+.campo-form {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.campo-form label {
+    color: #102A43;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+.campo-form input,
+.campo-form select,
+.campo-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #B8C9D2;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    color: #172B3A;
+    background-color: #FFFFFF;
+}
+
+.campo-form input:focus,
+.campo-form select:focus,
+.campo-form textarea:focus {
+    outline: none;
+    border-color: #256D85;
+    box-shadow: 0 0 0 2px rgba(37, 109, 133, 0.15);
+}
+
+.campo-form textarea {
+    resize: vertical;
+}
+
+.linha-dupla {
+    display: flex;
+    gap: 20px;
+}
+
+.linha-dupla .campo-form {
+    flex: 1;
+}
+
+.grupo-opcoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.opcao-inline {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #425466;
+}
+
+.opcao-inline input {
+    width: auto;
+}
+
+
+/* BOTÕES DO FORMULÁRIO */
+
+.acoes-formulario {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.acoes-formulario button {
+    padding: 13px 22px;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-limpar {
+    background-color: #E2E8EC;
+    color: #263B4A;
+}
+
+.btn-limpar:hover {
+    background-color: #C8D5DC;
+}
+
+.btn-enviar {
+    background-color: #176B65;
+    color: #FFFFFF;
+}
+
+.btn-enviar:hover {
+    background-color: #10534E;
+}
+
+
+/* LINKS E EFEITO HOVER */
+
+a {
+    color: #256D85;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #176B55;
+    text-decoration: underline;
+}
+
+
+/* RODAPÉ */
+
+#rodape-principal {
+    background-color: #102A43;
+    color: #DCEEF2;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 40px;
+}
+
+#rodape-principal p {
+    margin: 0;
+    font-size: 14px;
+}
+
+
+/* RESPONSIVIDADE PARA CELULARES E TELAS MENORES */
+
+@media (max-width: 768px) {
+
+    #conteudo-principal {
+        width: 94%;
+    }
+
+    .secao {
+        padding: 20px 15px;
+    }
+
+    #cabecalho-principal h1 {
+        font-size: 27px;
+    }
+
+    .linha-dupla {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .acoes-formulario {
+        flex-direction: column;
+    }
+
+    .acoes-formulario button {
+        width: 100%;
+    }
+
+    .grupo-opcoes {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    table {
+        min-width: 650px;
+    }
+
+    .tabela-fornecedores-filha {
+        min-width: 500px;
+    }
+}
